@@ -1,2 +1,3 @@
-# Messages-CRUD-FastAPI-Vue
+# Messages-CRUD-FastAPI/Vue
 Project for learning
+Test project
